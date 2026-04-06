@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\C# Projects\C# Calculator-With-Method\MethodWithCalculator\bin\Debug\net10.0\MethodWithCalculator.exe
+C:\Users\DELL\Desktop\C# Projects\C# Calculator-With-Method\MethodWithCalculator\bin\Debug\net10.0\MethodWithCalculator.deps.json
+C:\Users\DELL\Desktop\C# Projects\C# Calculator-With-Method\MethodWithCalculator\bin\Debug\net10.0\MethodWithCalculator.runtimeconfig.json
+C:\Users\DELL\Desktop\C# Projects\C# Calculator-With-Method\MethodWithCalculator\bin\Debug\net10.0\MethodWithCalculator.dll
+C:\Users\DELL\Desktop\C# Projects\C# Calculator-With-Method\MethodWithCalculator\bin\Debug\net10.0\MethodWithCalculator.pdb
+C:\Users\DELL\Desktop\C# Projects\C# Calculator-With-Method\MethodWithCalculator\obj\Debug\net10.0\MethodWithCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\C# Projects\C# Calculator-With-Method\MethodWithCalculator\obj\Debug\net10.0\MethodWithCalculator.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\C# Projects\C# Calculator-With-Method\MethodWithCalculator\obj\Debug\net10.0\MethodWithCalculator.AssemblyInfo.cs
+C:\Users\DELL\Desktop\C# Projects\C# Calculator-With-Method\MethodWithCalculator\obj\Debug\net10.0\MethodWithCalculator.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\C# Projects\C# Calculator-With-Method\MethodWithCalculator\obj\Debug\net10.0\MethodWithCalculator.dll
+C:\Users\DELL\Desktop\C# Projects\C# Calculator-With-Method\MethodWithCalculator\obj\Debug\net10.0\refint\MethodWithCalculator.dll
+C:\Users\DELL\Desktop\C# Projects\C# Calculator-With-Method\MethodWithCalculator\obj\Debug\net10.0\MethodWithCalculator.pdb
+C:\Users\DELL\Desktop\C# Projects\C# Calculator-With-Method\MethodWithCalculator\obj\Debug\net10.0\MethodWithCalculator.genruntimeconfig.cache
+C:\Users\DELL\Desktop\C# Projects\C# Calculator-With-Method\MethodWithCalculator\obj\Debug\net10.0\ref\MethodWithCalculator.dll
